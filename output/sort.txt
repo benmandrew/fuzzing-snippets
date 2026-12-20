@@ -1,0 +1,16 @@
+sort                 seed 1       3243 inputs  is_sorted(out, n + m)
+sort                 seed 2       3472 inputs  is_sorted(out, n + m)
+sort                 seed 3       2462 inputs  is_sorted(out, n + m)
+sort                 seed 4       2830 inputs  is_sorted(out, n + m)
+sort-weak            seed 1     680864 inputs  no crash
+sort-weak            seed 2     701732 inputs  no crash
+sort-weak            seed 3     513561 inputs  no crash
+sort-weak            seed 4     548034 inputs  no crash
+sort-raw             seed 1         16 inputs  is_sorted(a, n) && is_sorted(b, m)
+sort-raw             seed 2         23 inputs  is_sorted(a, n) && is_sorted(b, m)
+sort-raw             seed 3         16 inputs  is_sorted(a, n) && is_sorted(b, m)
+sort-raw             seed 4          7 inputs  is_sorted(a, n) && is_sorted(b, m)
+sort-fixed           seed 1     519368 inputs  no crash
+sort-fixed           seed 2     612688 inputs  no crash
+sort-fixed           seed 3     641592 inputs  no crash
+sort-fixed           seed 4     654567 inputs  no crash

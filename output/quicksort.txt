@@ -1,0 +1,4 @@
+quicksort            seed 1        172 inputs  too slow: 23217 steps for 228 bytes
+quicksort            seed 2         56 inputs  too slow: 20942 steps for 215 bytes
+quicksort            seed 3        195 inputs  too slow: 23021 steps for 220 bytes
+quicksort            seed 4        530 inputs  too slow: 29764 steps for 255 bytes

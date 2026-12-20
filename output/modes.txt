@@ -1,0 +1,9 @@
+new process        2057 a second
+fork               4549 a second
+in-process       175048 a second
+new process        2053 a second
+fork               4820 a second
+in-process       171356 a second
+new process        2073 a second
+fork               4616 a second
+in-process       172150 a second
